@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Laundry Pickup & Delivery MVP
 
 A simple web app for a laundry collection/delivery business.
@@ -66,8 +65,3 @@ This MVP is intentionally simple. Before accepting real customer payments or sen
 - business-specific pricing rules
 
 The app can be expanded without rebuilding it from scratch.
-pip install -r requirements.txt
-=======
-# siyaconnect
-general pickup &amp; delivery platform
->>>>>>> 8936efd0f59e42b435344bda45402bd2db02a0fd
