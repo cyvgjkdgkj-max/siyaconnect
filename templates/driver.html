@@ -74,23 +74,17 @@ Today's laundry collections
 
 <input type="hidden" name="status" value="Collected">
 
-<button class="action-btn success">
-Mark Collected
+<button type="submit" class="action-btn success">
+    Mark Collected
 </button>
 
 </form>
 
 {% else %}
 
-<form action="{{ url_for('driver_status', order_id=order.id) }}" method="post">
-
-<input type="hidden" name="status" value="Delivered">
-
-<button class="action-btn success">
-Complete Delivery
-</button>
-
-</form>
+<span class="status">
+Collected
+</span>
 
 {% endif %}
 
